@@ -25,6 +25,7 @@ function Section({ id, titre, intro, children }) {
 }
 
 export default function App() {
+  const lienMail = `mailto:${identite.email}?subject=${encodeURIComponent(identite.objetMail)}&body=${encodeURIComponent(identite.corpsMail)}`
   return (
     <Animations>
       <a className="skip" href="#contenu">Aller au contenu</a>
@@ -50,7 +51,7 @@ export default function App() {
             <Reveal as="h1">{identite.titre}</Reveal>
             <p className="lead">{identite.intro}</p>
             <p className="hero-actions">
-              <Bouton className="btn btn-main" href={`mailto:${identite.email}`}>Parler de votre besoin</Bouton>
+              <Bouton className="btn btn-main" href={lienMail}>Parler de votre besoin</Bouton>
               <Bouton className="btn" href={identite.cv}>Télécharger mon CV (PDF)</Bouton>
             </p>
             <ul className="trois" aria-label="Les trois univers">
@@ -81,12 +82,16 @@ export default function App() {
                 <ul>{p.saurez.map((s) => <li key={s}>{s}</li>)}</ul>
                 <h4>Ce que j'ai déjà fait</h4>
                 <p>{p.preuve}</p>
-                <h4>Durée et format</h4>
-                <p><T>{p.format}</T></p>
+                {p.format && (
+                  <>
+                    <h4>Durée et format</h4>
+                    <p><T>{p.format}</T></p>
+                  </>
+                )}
               </article>
             ))}
           </div>
-          <p className="statut"><T>{identite.statut}</T></p>
+          {identite.statut && <p className="statut"><T>{identite.statut}</T></p>}
         </Section>
 
         <Section
@@ -177,7 +182,7 @@ export default function App() {
 
         <Section id="contact" titre="Contact" intro="Décrivez-moi votre équipe et votre besoin, je vous réponds avec une proposition d'atelier.">
           <p>
-            <Bouton className="btn btn-main" href={`mailto:${identite.email}`}>Écrire par e-mail</Bouton>
+            <Bouton className="btn btn-main" href={lienMail}>Écrire par e-mail</Bouton>
             <Bouton className="btn" href={identite.linkedin}>Profil LinkedIn</Bouton>
           </p>
         </Section>
