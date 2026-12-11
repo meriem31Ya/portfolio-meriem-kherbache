@@ -1,3 +1,4 @@
+import { Reveal, Bouton, Animations } from './motion.jsx'
 import {
   identite, univers, prestations, recherche, enseignement,
   realisations, competences, certifications, formation,
@@ -15,7 +16,7 @@ function Section({ id, titre, intro, children }) {
   return (
     <section id={id} className="section" aria-labelledby={`${id}-titre`}>
       <div className="wrap">
-        <h2 id={`${id}-titre`}>{titre}</h2>
+        <Reveal as="h2" id={`${id}-titre`}>{titre}</Reveal>
         {intro && <p className="section-intro"><T>{intro}</T></p>}
         {children}
       </div>
@@ -25,7 +26,7 @@ function Section({ id, titre, intro, children }) {
 
 export default function App() {
   return (
-    <>
+    <Animations>
       <a className="skip" href="#contenu">Aller au contenu</a>
 
       <header className="top">
@@ -46,11 +47,11 @@ export default function App() {
       <main id="contenu">
         <section id="accueil" className="hero">
           <div className="wrap">
-            <h1>{identite.titre}</h1>
+            <Reveal as="h1">{identite.titre}</Reveal>
             <p className="lead">{identite.intro}</p>
             <p className="hero-actions">
-              <a className="btn btn-main" href={`mailto:${identite.email}`}>Parler de votre besoin</a>
-              <a className="btn" href={identite.cv}>Télécharger mon CV (PDF)</a>
+              <Bouton className="btn btn-main" href={`mailto:${identite.email}`}>Parler de votre besoin</Bouton>
+              <Bouton className="btn" href={identite.cv}>Télécharger mon CV (PDF)</Bouton>
             </p>
             <ul className="trois" aria-label="Les trois univers">
               {univers.map((u, i) => (
@@ -176,8 +177,8 @@ export default function App() {
 
         <Section id="contact" titre="Contact" intro="Décrivez-moi votre équipe et votre besoin, je vous réponds avec une proposition d'atelier.">
           <p>
-            <a className="btn btn-main" href={`mailto:${identite.email}`}>Écrire par e-mail</a>
-            <a className="btn" href={identite.linkedin}>Profil LinkedIn</a>
+            <Bouton className="btn btn-main" href={`mailto:${identite.email}`}>Écrire par e-mail</Bouton>
+            <Bouton className="btn" href={identite.linkedin}>Profil LinkedIn</Bouton>
           </p>
         </Section>
       </main>
@@ -187,6 +188,6 @@ export default function App() {
           <p>{identite.nom}. Site mis à jour en décembre 2026.</p>
         </div>
       </footer>
-    </>
+    </Animations>
   )
 }
