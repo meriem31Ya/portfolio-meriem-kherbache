@@ -1,6 +1,6 @@
 import {
   identite, univers, prestations, recherche, enseignement,
-  realisations, competences, certifications,
+  realisations, competences, certifications, formation,
 } from './data.js'
 
 // Affiche le texte normalement, et met en évidence les passages « [À COMPLÉTER ...] »
@@ -100,12 +100,15 @@ export default function App() {
               <ul>{recherche.points.map((p) => <li key={p}><T>{p}</T></li>)}</ul>
             </div>
             <aside className="carte-lilas">
-              <h3>Publication</h3>
-              <p>
-                <a href={recherche.publication.doi}>{recherche.publication.titre}</a>
-              </p>
-              <p>{recherche.publication.ou}</p>
-              <p><T>{recherche.note}</T></p>
+              <h3>Publications</h3>
+              <ul className="pubs">
+                {recherche.publications.map((p) => (
+                  <li key={p.doi}>
+                    <a href={p.doi}>{p.titre}</a>
+                    <span>{p.ou}</span>
+                  </li>
+                ))}
+              </ul>
               <p><a href={identite.scholar}>Voir mon profil Google Scholar</a></p>
             </aside>
           </div>
@@ -157,6 +160,18 @@ export default function App() {
             ))}
           </div>
           <p className="certs"><strong>Certifications : </strong>{certifications.join(' ; ')}.</p>
+        </Section>
+
+        <Section id="formation" titre="Formation">
+          <ol className="frise">
+            {formation.map((f) => (
+              <li key={f.titre}>
+                <p className="periode"><T>{f.periode}</T></p>
+                <h3>{f.titre}</h3>
+                <p className="lieu">{f.lieu}</p>
+              </li>
+            ))}
+          </ol>
         </Section>
 
         <Section id="contact" titre="Contact" intro="Décrivez-moi votre équipe et votre besoin, je vous réponds avec une proposition d'atelier.">

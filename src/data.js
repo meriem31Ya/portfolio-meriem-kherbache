@@ -100,12 +100,23 @@ export const recherche = {
     "Modèle hybride : +12 % de taux de détection des attaques sur NSL-KDD. [À COMPLÉTER : par rapport à quel modèle de référence]",
     'Analyse des faux positifs.',
   ],
-  publication: {
-    titre: 'A new wrapper feature selection model for anomaly-based intrusion detection systems',
-    ou: 'International Journal of Security and Networks, 2022',
-    doi: 'https://doi.org/10.1504/IJSN.2022.123298',
-  },
-  note: 'Trois publications au total. [À COMPLÉTER : liste des deux autres publications]',
+  publications: [
+    {
+      titre: 'A new wrapper feature selection model for anomaly-based intrusion detection systems',
+      ou: 'International Journal of Security and Networks, 17(2), 2022',
+      doi: 'https://doi.org/10.1504/IJSN.2022.123298',
+    },
+    {
+      titre: 'An enhanced approach of the k-means clustering for anomaly-based intrusion detection systems',
+      ou: 'International Conference on Computing, Computational Modelling and Applications (ICCMA), 2021',
+      doi: 'https://doi.org/10.1109/ICCMA53594.2021.00021',
+    },
+    {
+      titre: 'New wrapper feature selection algorithm for anomaly-based intrusion detection systems',
+      ou: 'International Symposium on Foundations and Practice of Security (FPS 2020), actes publiés en 2021',
+      doi: 'https://doi.org/10.1007/978-3-030-70881-8_1',
+    },
+  ],
 }
 
 export const enseignement = [
@@ -128,20 +139,31 @@ export const enseignement = [
   },
   {
     periode: 'Depuis octobre 2025',
-    poste: 'Formatrice en infrastructures sécurisées et développement d\'applications',
+    poste: "Formatrice en infrastructures sécurisées, bases de données et développement d'applications",
     lieu: 'Campus Numérique, Annecy [À COMPLÉTER : nom exact du campus]',
     points: [
-      "Parcours d'administration d'infrastructures sécurisées : Linux et SSH, OpenLDAP, PKI, pare-feu nftables, supervision avec Wazuh et Suricata.",
-      "Parcours de développement avec IA : agents de codage, LLM en local, RAG.",
+      "Promotion Administration d'infrastructures sécurisées : Linux et SSH, OpenLDAP, Samba, PKI, pare-feu nftables, supervision avec Wazuh, Suricata et Sysmon, sauvegarde BorgBackup (stratégie 3-2-1), Docker, GitLab CI.",
+      "Promotion AI & Data Engineer, pour des docteurs et chercheurs en reconversion : architecture et sécurisation de bases de données (SQL Server, PostgreSQL, MySQL), gestion des accès et des droits, sauvegarde et restauration.",
+      "Parcours concepteur développeur d'applications avec IA : front-end (Vue.js, React), sécurité applicative, agents de codage, LLM en local, RAG.",
+    ],
+  },
+  {
+    periode: 'Depuis mars 2025',
+    poste: "Formatrice en conception et développement d'applications (CDA)",
+    lieu: 'Simplon, Grenoble',
+    points: [
+      "Formatrice référente. Conception d'un parcours complet CDA et du planning d'une formation CDA Java.",
+      'Node.js et Express, API REST, authentification JWT, tests unitaires, sécurité applicative.',
+      'React, Git et GitLab CI, intégration et déploiement continus, Docker, méthodes Agile (Scrum, Kanban, user stories).',
     ],
   },
   {
     periode: 'Depuis février 2023 [À COMPLÉTER : 2023 ou 2024]',
-    poste: 'Formatrice en développement et en cybersécurité',
-    lieu: 'Simplon, Chambéry et Grenoble',
+    poste: 'Formatrice en développement web et web mobile (DWWM)',
+    lieu: 'Simplon, Chambéry',
     points: [
-      "Formatrice référente. Conception d'un parcours complet CDA (concepteur développeur d'applications) et du planning d'une formation CDA Java.",
-      "Ateliers pratiques, études de cas, évaluations, suivi des apprenants sur un LMS.",
+      'HTML, CSS, JavaScript, développement front-end et back-end, bases de données, Git, bonnes pratiques de développement et de sécurité web.',
+      "Ateliers pratiques, études de cas, évaluations, suivi des apprenants sur un LMS. Depuis le 23 novembre 2026, parcours « Acculturation à l'IA » de 140 heures.",
     ],
   },
   {
@@ -230,3 +252,21 @@ export const competences = [
 ]
 
 export const certifications = ['Microsoft SC-200 (décembre 2024)', 'Microsoft AZ-900 (août 2024)']
+
+export const formation = [
+  {
+    periode: '2018 à 2023 [À CONFIRMER : dates, LinkedIn indique aussi 2016 à 2019]',
+    titre: 'Doctorat en informatique, spécialité réseaux et systèmes distribués',
+    lieu: 'Université de Béjaïa et Université de Bretagne Occidentale (Brest). Soutenance le 4 juillet 2023.',
+  },
+  {
+    periode: '2013 à 2016',
+    titre: 'Master 2 en administration et sécurité des réseaux',
+    lieu: 'Université de Béjaïa, Algérie. Diplôme reconnu par l\'ENIC-NARIC.',
+  },
+  {
+    periode: '2022 à 2024',
+    titre: 'Formation suivie : Data Analyst (400 heures)',
+    lieu: 'Global Knowledge, Lyon. Power BI, ETL avec Talend, SQL et NoSQL. Certificat obtenu.',
+  },
+]
