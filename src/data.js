@@ -110,12 +110,20 @@ export const recherche = {
 
 export const enseignement = [
   {
-    periode: '[À CONFIRMER : période d\'intervention]',
-    poste: 'Modules FM04 et FM06',
-    lieu: "UFA [À CONFIRMER : intitulé de l'UFA]. Statut : [À CONFIRMER : statut de l'intervention]",
+    periode: "À partir du début de l'année 2027 [À CONFIRMER : dates précises]",
+    poste: 'Modules FM04 et FM06 (à venir)',
+    lieu: "UFA [À CONFIRMER : intitulé de l'UFA]. Statut : prestataire",
     points: [
       'FM04 « Audit de sécurité et conformité » : étude d\'un cas d\'entreprise, recherche de preuves, rédaction d\'un mini-rapport d\'audit.',
       'FM06 « Ethical Hacking et sécurité défensive » : sensibilisation au phishing, analyse d\'alertes avec Wazuh.',
+    ],
+  },
+  {
+    periode: '[À CONFIRMER : période, passée ou à venir]',
+    poste: 'Intervention en algorithmique, JavaScript et Node.js',
+    lieu: 'Université Savoie Mont Blanc [À CONFIRMER : établissement exact]. Statut : [À CONFIRMER : statut de l\'intervention]',
+    points: [
+      'Algorithmique, JavaScript et Node.js. [À CONFIRMER : autre module éventuel, niveau et public, volume horaire]',
     ],
   },
   {
