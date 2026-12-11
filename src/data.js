@@ -120,10 +120,10 @@ export const enseignement = [
   },
   {
     periode: '[À CONFIRMER : période, passée ou à venir]',
-    poste: 'Intervention en algorithmique, JavaScript et Node.js',
+    poste: 'Intervention en algorithmique, JavaScript, Node.js et bases de données',
     lieu: 'Université Savoie Mont Blanc [À CONFIRMER : établissement exact]. Statut : [À CONFIRMER : statut de l\'intervention]',
     points: [
-      'Algorithmique, JavaScript et Node.js. [À CONFIRMER : autre module éventuel, niveau et public, volume horaire]',
+      'Algorithmique, JavaScript, Node.js et bases de données. [À CONFIRMER : niveau et public, volume horaire]',
     ],
   },
   {
