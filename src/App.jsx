@@ -5,9 +5,9 @@ import {
 
 // Affiche le texte normalement, et met en évidence les passages « [À COMPLÉTER ...] »
 function T({ children }) {
-  const parts = String(children).split(/(\[À COMPLÉTER[^\]]*\])/g)
+  const parts = String(children).split(/(\[À (?:COMPLÉTER|CONFIRMER)[^\]]*\])/g)
   return parts.map((p, i) =>
-    p.startsWith('[À COMPLÉTER') ? <mark className="todo" key={i}>{p}</mark> : p
+    p.startsWith('[À ') ? <mark className="todo" key={i}>{p}</mark> : p
   )
 }
 
@@ -69,7 +69,7 @@ export default function App() {
         <Section
           id="prestations"
           titre="Prestations"
-          intro="Trois ateliers pratiques, pour des équipes en entreprise, des écoles et des organismes de formation."
+          intro="Quatre prestations, pour des équipes en entreprise, des écoles et des organismes de formation."
         >
           <div className="offres">
             {prestations.map((p) => (
@@ -120,9 +120,9 @@ export default function App() {
             {enseignement.map((e) => (
               <li key={e.poste + e.periode}>
                 <p className="periode"><T>{e.periode}</T></p>
-                <h3>{e.poste}</h3>
+                <h3><T>{e.poste}</T></h3>
                 <p className="lieu"><T>{e.lieu}</T></p>
-                <ul>{e.points.map((p) => <li key={p}>{p}</li>)}</ul>
+                <ul>{e.points.map((p) => <li key={p}><T>{p}</T></li>)}</ul>
               </li>
             ))}
           </ol>
@@ -137,8 +137,8 @@ export default function App() {
             {realisations.map((r) => (
               <details key={r.titre}>
                 <summary>
-                  <span className="r-titre">{r.titre}</span>
-                  <span className="r-resume">{r.resume}</span>
+                  <span className="r-titre"><T>{r.titre}</T></span>
+                  <span className="r-resume"><T>{r.resume}</T></span>
                 </summary>
                 <ul>{r.details.map((d) => <li key={d}><T>{d}</T></li>)}</ul>
                 {r.lien && <p className="r-lien"><a href={r.lien.url}>{r.lien.texte}</a></p>}

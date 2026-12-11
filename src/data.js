@@ -6,7 +6,7 @@ export const identite = {
   nom: 'Meriem Kherbache',
   titre: 'Consultante et formatrice indépendante en IA et cybersécurité',
   intro:
-    "Je propose aux entreprises, aux écoles et aux organismes de formation des ateliers pratiques pour utiliser l'IA générative au travail, reconnaître le phishing et analyser les journaux d'événements (logs) et les alertes avec Wazuh.",
+    "Je propose aux entreprises, aux écoles et aux organismes de formation des ateliers pratiques pour utiliser l'IA générative au travail, reconnaître le phishing et analyser les journaux d'événements (logs) et les alertes avec Wazuh. J'accompagne aussi les équipes pédagogiques qui veulent intégrer l'IA générative dans leurs formations.",
   email: 'kherbache.meriem1@gmail.com',
   linkedin: 'https://www.linkedin.com/in/meriemk-1a092b153',
   scholar: 'https://scholar.google.com/citations?user=5Uo5veIAAAAJ',
@@ -19,7 +19,7 @@ export const univers = [
   {
     id: 'prestations',
     nom: 'Prestations',
-    phrase: 'Ateliers pour entreprises, écoles et organismes de formation.',
+    phrase: "Acculturation à l'IA, sensibilisation au phishing, analyse de logs avec Wazuh, ingénierie pédagogique et intégration de l'IA.",
     preuve: "Parcours de 140 h en acculturation à l'IA, Simplon Chambéry, 2026.",
   },
   {
@@ -74,6 +74,18 @@ export const prestations = [
       "J'enseigne la supervision et la détection (Wazuh, Suricata, Sysmon) dans un parcours d'administration d'infrastructures sécurisées, et j'ai rédigé un atelier public en 11 modules : déploiement de Wazuh, agent Windows, Sysmon, lecture des alertes, analyse d'un hash de malware, règles YARA et Sigma, intégration de Suricata. Ma thèse portait sur la détection d'intrusions et l'analyse des faux positifs.",
     format: '[À COMPLÉTER : durée, prérequis techniques, environnement de TP]',
   },
+  {
+    titre: "Ingénierie pédagogique et intégration de l'IA",
+    pitch: "Accompagner les équipes qui souhaitent intégrer l'IA générative dans leurs formations.",
+    saurez: [
+      "Concevoir des briefs (consignes) clairs pour guider l'IA et les apprenants",
+      "Créer des activités adaptées au métier des participants",
+      "Évaluer les productions réalisées avec l'IA",
+    ],
+    preuve:
+      "J'ai conçu le parcours « Acculturation à l'IA » de Simplon Chambéry : activités tirées du poste de chaque stagiaire, exercices sur une entreprise fictive, grille d'évaluation à trois niveaux. J'ai aussi conçu un parcours complet CDA et assuré la coordination pédagogique à l'école Cifep.",
+    format: '[À COMPLÉTER : durée et format proposés (conseil, atelier de conception, accompagnement suivi)]',
+  },
 ]
 
 export const recherche = {
@@ -97,6 +109,15 @@ export const recherche = {
 }
 
 export const enseignement = [
+  {
+    periode: '[À CONFIRMER : période d\'intervention]',
+    poste: 'Modules FM04 et FM06',
+    lieu: "UFA [À CONFIRMER : intitulé de l'UFA]. Statut : [À CONFIRMER : statut de l'intervention]",
+    points: [
+      'FM04 « Audit de sécurité et conformité » : étude d\'un cas d\'entreprise, recherche de preuves, rédaction d\'un mini-rapport d\'audit.',
+      'FM06 « Ethical Hacking et sécurité défensive » : sensibilisation au phishing, analyse d\'alertes avec Wazuh.',
+    ],
+  },
   {
     periode: 'Depuis octobre 2025',
     poste: 'Formatrice en infrastructures sécurisées et développement d\'applications',
@@ -170,6 +191,16 @@ export const realisations = [
       "Installation de Sysmon, génération d'un événement de test et vérification de l'alerte dans le tableau de bord.",
       "Analyse d'un hash de malware, étude d'un domaine et d'une adresse IP, exercice d'écriture de règles YARA et Sigma, intégration de Suricata avec l'agent Wazuh.",
       "Usage pédagogique en laboratoire isolé. [À COMPLÉTER : captures d'écran (les dossiers du dépôt sont encore vides), public et durée de l'atelier]",
+    ],
+  },
+  {
+    titre: 'Projet DAREST : analyse de logs [À CONFIRMER : orthographe de « DAREST »]',
+    resume: "Analyse de journaux d'événements. [À CONFIRMER : cadre et dates du projet]",
+    details: [
+      'Contexte : [À CONFIRMER : organisation, objectif du projet, période]',
+      'Mon rôle : [À CONFIRMER : ce que vous avez fait vous-même]',
+      "Logs analysés : [À CONFIRMER : type de journaux, source, volume, période couverte]",
+      'Livrable : [À CONFIRMER : rapport, tableau de bord, recommandations, présentation]',
     ],
   },
   {

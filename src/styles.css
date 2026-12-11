@@ -118,7 +118,7 @@ a:hover { color: var(--corail); }
   .hero { padding: 4rem 0 4.5rem; }
   .trois { grid-template-columns: 1.35fr 1fr 1fr; gap: 1rem; }
   .bande a { padding: 1.4rem 1.4rem 1.5rem; }
-  .offres { grid-template-columns: repeat(3, 1fr); }
+  .offres { grid-template-columns: repeat(2, 1fr); }
   .deux { grid-template-columns: 1.5fr 1fr; gap: 2.5rem; }
   .competences { grid-template-columns: repeat(4, 1fr); }
   .section { padding: 4rem 0; }
